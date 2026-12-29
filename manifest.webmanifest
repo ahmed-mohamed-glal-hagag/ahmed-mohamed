@@ -1,0 +1,18 @@
+{
+  "name": "بطل القراءة: مغامرة الجزر الخمس",
+  "short_name": "بطل القراءة",
+  "description": "لعبة قراءة عربية للصغار من ٧ لـ ١٠ سنين: خمس جزر، خمس مهارات قراءة، ونجوم بتتجمع.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#BDEBFF",
+  "theme_color": "#FFC94D",
+  "icons": [
+    { "src": "./icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "./icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "./icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
